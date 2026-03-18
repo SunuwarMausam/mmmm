@@ -1,0 +1,112 @@
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        h1,h2,h3,h4,h5,h6{
+            font-family: "Roboto Slab", serif;
+        }
+         body {
+            background: #fff;
+            font-family: "Raleway", sans-serif;
+        }
+        ul {
+            list-style-type: none;
+        }
+
+        a {
+            text-decoration: none;
+
+        }
+
+        nav {
+            padding: 20px 25px;
+            background: rgb(56, 56, 223);
+            display: flex;
+            justify-content: space-between;
+            color: #fff;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+        }
+
+        .mobile {
+            display: none;
+        }
+
+        @media (max-width: 600px) {
+            .mobile {
+                display: block;
+            }
+
+            nav ul {
+                display: none;
+            }
+        }
+
+        .hero {
+            padding: 100px;
+            text-align: center;
+            background: linear-gradient(black, #0000007b), url(https://images.unsplash.com/photo-1764489307253-da5c9c311fa2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+       
+
+        .title {
+            text-align: center;
+
+        }
+
+        .py {
+            padding: 30px 0;
+        }
+
+        .flex {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            padding: 20px;
+            text-align: center;
+            background: white;
+            width: 300px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .form {
+            width: 200px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .form input {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 100%;
+        }
+
+        .btn {
+            background: rgb(56, 56, 223);
+            color: white;
+            padding: 5px;
+        }
+
+        footer {
+            background:rgb(56, 56, 223);
+            text-align: center;
+            color: white;
+        }

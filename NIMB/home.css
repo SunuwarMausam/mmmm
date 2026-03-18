@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul{
+    list-style-type: none;
+}
+a{text-decoration: none;
+outline: none;
+}
+body{
+    font-family: "Raleway", sans-serif;
+}
+.container{
+    width: 1200px;
+    margin: auto;
+}
+
+.flex{
+    display: flex;
+
+}
+.jc
+{
+    justify-content: space-between;
+
+}
+.ai{
+    align-items: center;
+}
+.gap{
+    gap: 20px;
+}
+
+.p{
+    padding: 15px 0;
+}
+.top
+{background-color: #1F4C9C; color: white;}
